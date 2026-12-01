@@ -6,7 +6,7 @@ Generative art made with Python, mathematics and a bit of patience. Each piece i
 
 ### Golden spiral galaxy
 
-![Golden spiral galaxy](golden-spiral/spiral.png)
+![Golden spiral galaxy](Spiral.png)
 
 A small piece of generative art built from elementary linear algebra in Python.
 
@@ -24,7 +24,6 @@ The whole image comes from three 2 × 2 matrices applied repeatedly: deformation
 
 ```bash
 pip install -r requirements.txt
-cd golden-spiral
 python spiral.py
 ```
 
