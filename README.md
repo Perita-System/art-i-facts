@@ -4,9 +4,9 @@ Generative art made with Python, mathematics and a bit of patience. Each piece i
 
 ## Pieces
 
-### Golden spiral galaxy
+### Spiral galaxy
 
-![Golden spiral galaxy](Spiral.png)
+![Spiral galaxy](Spiral.png)
 
 A small piece of generative art built from elementary linear algebra in Python.
 
